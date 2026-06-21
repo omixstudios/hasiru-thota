@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hasiru Thota | ಹಸಿರು ತೋಟ — Fresh Fruits & Vegetables</title>
+<meta name="description" content="Hasiru Thota — daily fresh fruits and vegetables, direct from the farmer to you.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Noto+Sans+Kannada:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- ===== PASTE GOOGLE ADSENSE VERIFICATION / AUTO-ADS SCRIPT HERE ONCE APPROVED ===== -->
+<!-- It looks like: <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossorigin="anonymous"></script> -->
+<!-- ================================================================================ -->
+<style>
+  :root{
+    --bg-deep:#070f1c;
+    --bg-panel:#0d2038;
+    --bg-panel-2:#102943;
+    --accent-green:#5fbe7b;
+    --accent-green-dim:#3c8a59;
+    --accent-mango:#f2a340;
+    --text-main:#eaf1f8;
+    --text-muted:#8fa7c0;
+    --border:rgba(255,255,255,0.08);
+    --radius:18px;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+
+  html{scroll-behavior:smooth;}
+
+  body{
+    background:var(--bg-deep);
+    color:var(--text-main);
+    font-family:'Inter',sans-serif;
+    line-height:1.55;
+    overflow-x:hidden;
+  }
+
+  h1,h2,h3{font-family:'Poppins',sans-serif;letter-spacing:-0.01em;}
+
+  /* ---------- language toggle: show/hide, never mix ---------- */
+  .kn{display:none;}
+  .en{display:inline;}
+  html.lang-kn .en{display:none;}
+  html.lang-kn .kn{display:inline;}
+  html.lang-kn body{font-family:'Noto Sans Kannada',sans-serif;}
+  html.lang-kn h1, html.lang-kn h2, html.lang-kn h3{font-family:'Noto Sans Kannada',sans-serif;}
+
+  a{color:inherit;text-decoration:none;}
+
+  :focus-visible{
+    outline:2px solid var(--accent-green);
+    outline-offset:3px;
+  }
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:16px 24px;
+    background:rgba(7,15,28,0.85);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--border);
+  }
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem;}
+  .brand .leaf{font-size:1.4rem;}
+  nav{display:flex;gap:22px;font-size:0.92rem;color:var(--text-muted);}
+  nav a:hover{color:var(--text-main);}
+  .lang-toggle{
+    display:flex;border:1px solid var(--border);border-radius:999px;
+    overflow:hidden;font-size:0.82rem;font-weight:600;cursor:pointer;
+    background:var(--bg-panel);
+  }
+  .lang-toggle button{
+    padding:7px 14px;border:none;background:transparent;color:var(--text-muted);
+    cursor:pointer;font-family:inherit;font-size:0.82rem;font-weight:600;
+  }
+  .lang-toggle button.active{background:var(--accent-green);color:#06150d;}
+
+  @media (max-width:720px){
+    nav{display:none;}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;
+    padding:64px 24px 0;
+    text-align:center;
+    background:radial-gradient(circle at 50% 0%, rgba(95,190,123,0.16), transparent 60%);
+  }
+  .badge{
+    display:inline-block;padding:6px 16px;border:1px solid var(--accent-green-dim);
+    border-radius:999px;color:var(--accent-green);font-size:0.78rem;font-weight:600;
+    margin-bottom:18px;background:rgba(95,190,123,0.08);
+  }
+  .hero h1{font-size:3rem;font-weight:800;color:var(--text-main);}
+  .hero h1 small{display:block;font-size:1rem;font-weight:500;color:var(--text-muted);margin-top:8px;letter-spacing:0.02em;}
+  .hero p{
+    max-width:520px;margin:18px auto 0;color:var(--text-muted);font-size:1.05rem;
+  }
+
+  /* ---------- conveyor / signature element ---------- */
+  .belt-wrap{
+    margin-top:46px;
+    border-top:1px solid var(--border);
+    border-bottom:1px solid var(--border);
+    background:linear-gradient(180deg, var(--bg-panel), var(--bg-deep));
+    overflow:hidden;
+    padding:18px 0;
+  }
+  .belt{
+    display:flex;width:max-content;gap:46px;
+    animation:scrollBelt 26s linear infinite;
+    font-size:2.1rem;
+  }
+  .belt:hover{animation-play-state:paused;}
+  @keyframes scrollBelt{
+    from{transform:translateX(0);}
+    to{transform:translateX(-50%);}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .belt{animation:none;}
+    html{scroll-behavior:auto;}
+  }
+
+  /* ---------- sections ---------- */
+  section.block{padding:72px 24px;max-width:1080px;margin:0 auto;}
+  .section-head{text-align:center;margin-bottom:42px;}
+  .section-head .eyebrow{color:var(--accent-mango);font-weight:600;font-size:0.82rem;letter-spacing:0.06em;text-transform:uppercase;}
+  .section-head h2{font-size:2rem;margin-top:6px;}
+  .section-head p{color:var(--text-muted);margin-top:8px;}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s ease;}
+  .reveal.in{opacity:1;transform:translateY(0);}
+
+  /* promise cards */
+  .promise-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;
+  }
+  .promise-card{
+    background:linear-gradient(160deg, var(--bg-panel), var(--bg-panel-2));
+    border:1px solid var(--border);border-radius:var(--radius);
+    padding:26px 22px;
+  }
+  .promise-card .icon{font-size:1.8rem;display:block;margin-bottom:14px;}
+  .promise-card h3{font-size:1.05rem;margin-bottom:8px;color:var(--text-main);}
+  .promise-card p{font-size:0.92rem;color:var(--text-muted);}
+
+  /* produce grids */
+  .produce-grid{
+    display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:14px;
+  }
+  .produce-card{
+    background:var(--bg-panel);border:1px solid var(--border);border-radius:14px;
+    padding:20px 10px;text-align:center;transition:transform .25s ease, border-color .25s ease;
+  }
+  .produce-card:hover{transform:translateY(-4px);border-color:var(--accent-green-dim);}
+  .produce-card .emoji{font-size:1.9rem;display:block;margin-bottom:8px;}
+  .produce-card .name{font-size:0.88rem;color:var(--text-main);font-weight:500;}
+
+  #fruits .produce-card:hover{border-color:#c9893a;}
+
+  /* delivery */
+  .call-row{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;}
+  .call-btn{
+    display:flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;
+    background:linear-gradient(135deg, var(--accent-mango), #d9842a);
+    color:#1c0f02;font-weight:700;font-size:1rem;
+    box-shadow:0 8px 22px rgba(242,163,64,0.22);
+    transition:transform .2s ease;
+  }
+  .call-btn:hover{transform:translateY(-3px);}
+
+  /* branches */
+  .branch-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;}
+  .branch-card{
+    display:flex;align-items:flex-start;gap:10px;
+    background:var(--bg-panel);border:1px solid var(--border);border-radius:14px;
+    padding:14px 16px;font-size:0.9rem;color:var(--text-main);
+  }
+  .branch-card .pin{font-size:1.05rem;flex-shrink:0;}
+
+  /* ad slots */
+  .ad-slot{
+    max-width:1080px;margin:0 auto;padding:0 24px;
+  }
+  .ad-slot .ad-box{
+    min-height:0;
+  }
+
+  /* footer */
+  footer{
+    text-align:center;padding:40px 24px 28px;border-top:1px solid var(--border);
+    color:var(--text-muted);font-size:0.88rem;
+  }
+  footer .foot-brand{font-family:'Poppins',sans-serif;font-weight:700;color:var(--text-main);font-size:1.1rem;margin-bottom:6px;}
+  footer .credit{margin-top:18px;font-size:0.74rem;opacity:0.55;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand"><span class="leaf">🌿</span>
+    <span class="en">Hasiru Thota</span><span class="kn">ಹಸಿರು ತೋಟ</span>
+  </div>
+  <nav>
+    <a href="#top"><span class="en">Home</span><span class="kn">ಮುಖಪುಟ</span></a>
+    <a href="#promise"><span class="en">Our Promise</span><span class="kn">ನಮ್ಮ ಭರವಸೆ</span></a>
+    <a href="#veg"><span class="en">Vegetables</span><span class="kn">ತರಕಾರಿಗಳು</span></a>
+    <a href="#fruits"><span class="en">Fruits</span><span class="kn">ಹಣ್ಣುಗಳು</span></a>
+    <a href="#delivery"><span class="en">Delivery</span><span class="kn">ಡೆಲಿವರಿ</span></a>
+    <a href="#branches"><span class="en">Branches</span><span class="kn">ಶಾಖೆಗಳು</span></a>
+  </nav>
+  <div class="lang-toggle" role="group" aria-label="Language">
+    <button id="btn-en" class="active" aria-pressed="true">EN</button>
+    <button id="btn-kn" aria-pressed="false">ಕನ್ನಡ</button>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <span class="badge">
+    <span class="en">13+ neighbourhood branches across Bengaluru</span>
+    <span class="kn">ಬೆಂಗಳೂರಿನಾದ್ಯಂತ 13+ ಶಾಖೆಗಳು</span>
+  </span>
+  <h1>
+    <span class="en">Hasiru Thota</span><span class="kn">ಹಸಿರು ತೋಟ</span>
+    <small><span class="en">Hasiru Group · Fruits &amp; Vegetable Shop</span><span class="kn">ಹಸಿರು ಗ್ರೂಪ್ · ಹಣ್ಣು ಮತ್ತು ತರಕಾರಿ ಅಂಗಡಿ</span></small>
+  </h1>
+  <p>
+    <span class="en">Daily fresh fruits &amp; vegetables, sold straight from the farmer to you.</span>
+    <span class="kn">ಪ್ರತಿದಿನ ತಾಜಾ ಹಣ್ಣುಗಳು ಮತ್ತು ತರಕಾರಿಗಳು — ರೈತರಿಂದ ನೇರವಾಗಿ ನಿಮಗೆ.</span>
+  </p>
+</section>
+
+<div class="belt-wrap">
+  <div class="belt" id="belt"></div>
+</div>
+
+<div class="ad-slot">
+  <div class="ad-box"><!-- PASTE ADSENSE AD UNIT CODE HERE --></div>
+</div>
+
+<section class="block reveal" id="promise">
+  <div class="section-head">
+    <div class="eyebrow"><span class="en">Why Hasiru Thota</span><span class="kn">ಏಕೆ ಹಸಿರು ತೋಟ</span></div>
+    <h2><span class="en">Our Promise</span><span class="kn">ನಮ್ಮ ಭರವಸೆ</span></h2>
+  </div>
+  <div class="promise-grid">
+    <div class="promise-card">
+      <span class="icon">🌿</span>
+      <h3><span class="en">Best quality, honest prices</span><span class="kn">ಉತ್ತಮ ಗುಣಮಟ್ಟ, ಸೂಕ್ತ ಬೆಲೆ</span></h3>
+      <p><span class="en">Fresh fruits and vegetables at the most reasonable rates, every day.</span>
+         <span class="kn">ತಾಜಾ ಹಣ್ಣು ಮತ್ತು ತರಕಾರಿಗಳನ್ನು ಉತ್ತಮ ಗುಣಮಟ್ಟ ಮತ್ತು ಕಡಿಮೆ ದರದಲ್ಲಿ ಒದಗಿಸುತ್ತೇವೆ.</span></p>
+    </div>
+    <div class="promise-card">
+      <span class="icon">🤝</span>
+      <h3><span class="en">Pick it yourself</span><span class="kn">ನೀವೇ ಆರಿಸಿಕೊಳ್ಳಿ</span></h3>
+      <p><span class="en">Choose exactly what you want — every basket is yours to handpick.</span>
+         <span class="kn">ನಿಮಗೆ ಬೇಕಾದ ತರಕಾರಿ ಹಣ್ಣುಗಳನ್ನು ನೀವೇ ಸ್ವಯಂ ಆರಿಸಿಕೊಳ್ಳುವ ವ್ಯವಸ್ಥೆ.</span></p>
+    </div>
+    <div class="promise-card">
+      <span class="icon">💐</span>
+      <h3><span class="en">Bulk for celebrations</span><span class="kn">ಸಮಾರಂಭಗಳಿಗೆ ಸಗಟು ದರ</span></h3>
+      <p><span class="en">Weddings and functions get wholesale rates on full-scale orders.</span>
+         <span class="kn">ಮದುವೆ ಮತ್ತು ಎಲ್ಲಾ ಸಮಾರಂಭಗಳಿಗೆ ಹೋಲ್‌ಸೇಲ್ ದರದಲ್ಲಿ ಪೂರೈಕೆ.</span></p>
+    </div>
+    <div class="promise-card">
+      <span class="icon">⚖️</span>
+      <h3><span class="en">Wholesale &amp; retail, both</span><span class="kn">ಸಗಟು ಮತ್ತು ಚಿಲ್ಲರೆ — ಎರಡೂ</span></h3>
+      <p><span class="en">One kitchen or a hundred — our prices flex with you.</span>
+         <span class="kn">ಒಂದು ಮನೆಗಾಗಲಿ, ನೂರು ಮನೆಗಳಿಗಾಗಲಿ — ಬೆಲೆ ನಿಮಗೆ ಹೊಂದುತ್ತದೆ.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="block reveal" id="veg">
+  <div class="section-head">
+    <div class="eyebrow"><span class="en">In Stock Today</span><span class="kn">ಇಂದಿನ ದಾಸ್ತಾನು</span></div>
+    <h2><span class="en">Fresh Vegetables</span><span class="kn">ತಾಜಾ ತರಕಾರಿಗಳು</span></h2>
+    <p><span class="en">Picked fresh, sold daily.</span><span class="kn">ಪ್ರತಿದಿನ ತಾಜಾ ತರಕಾರಿಗಳು.</span></p>
+  </div>
+  <div class="produce-grid" id="veg-grid"></div>
+</section>
+
+<section class="block reveal" id="fruits">
+  <div class="section-head">
+    <div class="eyebrow"><span class="en">In Stock Today</span><span class="kn">ಇಂದಿನ ದಾಸ್ತಾನು</span></div>
+    <h2><span class="en">Fresh Fruits</span><span class="kn">ತಾಜಾ ಹಣ್ಣುಗಳು</span></h2>
+    <p><span class="en">Sweet, ripe, and ready.</span><span class="kn">ಸಿಹಿಯಾದ, ಮಾಗಿದ ಹಣ್ಣುಗಳು.</span></p>
+  </div>
+  <div class="produce-grid" id="fruit-grid"></div>
+</section>
+
+<div class="ad-slot">
+  <div class="ad-box"><!-- PASTE ADSENSE AD UNIT CODE HERE --></div>
+</div>
+
+<section class="block reveal" id="delivery">
+  <div class="section-head">
+    <div class="eyebrow"><span class="en">Order &amp; Delivery</span><span class="kn">ಆರ್ಡರ್ ಮತ್ತು ಡೆಲಿವರಿ</span></div>
+    <h2><span class="en">Free Home Delivery</span><span class="kn">ಉಚಿತ ಹೋಮ್ ಡೆಲಿವರಿ</span></h2>
+    <p><span class="en">Call ahead and we'll bring the basket to your door.</span>
+       <span class="kn">ಮುಂಚಿತವಾಗಿ ಕರೆ ಮಾಡಿ, ನಾವು ನಿಮ್ಮ ಬಾಗಿಲಿಗೆ ತಂದು ಕೊಡುತ್ತೇವೆ.</span></p>
+  </div>
+  <div class="call-row">
+    <a class="call-btn" href="tel:+916362620040">📞 <span>63626 20040</span></a>
+    <a class="call-btn" href="tel:+917204362569">📞 <span>72043 62569</span></a>
+  </div>
+</section>
+
+<section class="block reveal" id="branches">
+  <div class="section-head">
+    <div class="eyebrow"><span class="en">Find Us</span><span class="kn">ನಮ್ಮನ್ನು ಹುಡುಕಿ</span></div>
+    <h2><span class="en">13 Branches Across Bengaluru</span><span class="kn">ಬೆಂಗಳೂರಿನಾದ್ಯಂತ 13 ಶಾಖೆಗಳು</span></h2>
+    <p><span class="en">There's probably one right around the corner.</span>
+       <span class="kn">ಒಂದು ಶಾಖೆ ನಿಮ್ಮ ಸಮೀಪದಲ್ಲೇ ಇರಬಹುದು.</span></p>
+  </div>
+  <div class="branch-grid" id="branch-grid"></div>
+</section>
+
+<footer>
+  <div class="foot-brand"><span class="en">Hasiru Thota</span><span class="kn">ಹಸಿರು ತೋಟ</span></div>
+  <div><span class="en">From our farms to your kitchen — fresh, every single day.</span><span class="kn">ನಮ್ಮ ಹೊಲದಿಂದ ನಿಮ್ಮ ಅಡುಗೆಮನೆಗೆ — ಪ್ರತಿದಿನ ತಾಜಾ.</span></div>
+  <div class="credit">Site by Omix Studios</div>
+</footer>
+
+<script>
+  // ---------- data ----------
+  var veggies = [
+    ["🥕","Carrot","ಕ್ಯಾರೆಟ್"], ["🍅","Tomato","ಟೊಮೆಟೊ"], ["⚪","Radish","ಮುಳ್ಳಂಗಿ"],
+    ["🟣","Beetroot","ಬೀಟ್ರೂಟ್"], ["🥔","Potato","ಆಲೂಗಡ್ಡೆ"], ["🧅","Onion","ಈರುಳ್ಳಿ"],
+    ["🍆","Brinjal","ಬದನೆಕಾಯಿ"], ["🥬","Cabbage","ಎಲೆಕೋಸು"], ["🫑","Capsicum","ದೊಡ್ಡ ಮೆಣಸಿನಕಾಯಿ"],
+    ["🥒","Cucumber","ಸೌತೆಕಾಯಿ"], ["🌶️","Green Chilli","ಹಸಿಮೆಣಸಿನಕಾಯಿ"], ["🧄","Garlic","ಬೆಳ್ಳುಳ್ಳಿ"]
+  ];
+  var fruits = [
+    ["🍌","Banana","ಬಾಳೆಹಣ್ಣು"], ["🍎","Apple","ಸೇಬು"], ["🥭","Mango","ಮಾವಿನ ಹಣ್ಣು"],
+    ["🍉","Watermelon","ಕಲ್ಲಂಗಡಿ ಹಣ್ಣು"], ["🍇","Grapes","ದ್ರಾಕ್ಷಿ"], ["🔴","Pomegranate","ದಾಳಿಂಬೆ"],
+    ["🍊","Orange","ಕಿತ್ತಳೆ ಹಣ್ಣು"], ["🍍","Pineapple","ಅನಾನಸ್"], ["🍐","Guava","ಸೀಬೆ ಹಣ್ಣು"],
+    ["🍋","Lemon","ನಿಂಬೆಹಣ್ಣು"], ["🍈","Muskmelon","ಖರ್ಬೂಜ"], ["🟤","Sapota (Chikoo)","ಸಪೋಟ"]
+  ];
+
+  function renderGrid(targetId, items){
+    var el = document.getElementById(targetId);
+    el.innerHTML = items.map(function(i){
+      return '<div class="produce-card">'
+        + '<span class="emoji">'+i[0]+'</span>'
+        + '<span class="name"><span class="en">'+i[1]+'</span><span class="kn">'+i[2]+'</span></span>'
+        + '</div>';
+    }).join('');
+  }
+  renderGrid('veg-grid', veggies);
+  renderGrid('fruit-grid', fruits);
+
+  // belt = veggies + fruits emoji, duplicated for seamless loop
+  var beltEmojis = veggies.concat(fruits).map(function(i){return i[0];});
+  var beltHtml = beltEmojis.map(function(e){return '<span>'+e+'</span>';}).join('');
+  document.getElementById('belt').innerHTML = beltHtml + beltHtml;
+
+  var branches = [
+    ["RR Nagar (Near Kapi Katte)","ಆರ್.ಆರ್. ನಗರ (ಕಾಪಿ ಕಟ್ಟೆ ಬಳಿ)"],
+    ["RR Nagar (Ideal Homes)","ಆರ್.ಆರ್. ನಗರ (ಐಡಿಯಲ್ ಹೋಮ್ಸ್)"],
+    ["ISRO Layout (Opp. Canara Bank)","ಇಸ್ರೋ ಲೇಔಟ್ (ಕೆನರಾ ಬ್ಯಾಂಕ್ ಎದುರು)"],
+    ["Gubbalala (Near Ritu Hospital)","ಗುಬ್ಬಳಾಲ (ರಿತು ಆಸ್ಪತ್ರೆ ಬಳಿ)"],
+    ["Ramanjaneyanagara (Near Brundavana Hotel)","ರಾಮಾಂಜನೇಯ ನಗರ (ಬೃಂದಾವನ ಹೋಟೆಲ್ ಬಳಿ)"],
+    ["Padmanabhanagara (Near Royal Mart)","ಪದ್ಮನಾಭ ನಗರ (ರಾಯಲ್ ಮಾರ್ಟ್ ಬಳಿ)"],
+    ["Sanjay Nagara (Near Udupi Upachar Hotel)","ಸಂಜಯ ನಗರ (ಉಡುಪಿ ಉಪಚಾರ್ ಹೋಟೆಲ್ ಬಳಿ)"],
+    ["RR Nagar (Near Big Bite)","ಆರ್.ಆರ್. ನಗರ (ಬಿಗ್ ಬೈಟ್ ಬಳಿ)"],
+    ["Gubbalala (Mantri Tranquil)","ಗುಬ್ಬಳಾಲ (ಮಂತ್ರಿ ಟ್ರಾಂಕ್ವಿಲ್)"],
+    ["Vidyaranyapura (Near Sai Baba Temple)","ವಿದ್ಯಾರಣ್ಯಪುರ (ಸಾಯಿ ಬಾಬಾ ದೇವಸ್ಥಾನ ಬಳಿ)"],
+    ["Judicial Layout (Near ICICI Bank)","ಜುಡಿಷಿಯಲ್ ಲೇಔಟ್ (ಐಸಿಐಸಿಐ ಬ್ಯಾಂಕ್ ಬಳಿ)"],
+    ["Yelahanka, NTI Layout (Near Vivekananda School)","ಯಲಹಂಕ, ಎನ್‌ಟಿಐ ಲೇಔಟ್ (ವಿವೇಕಾನಂದ ಶಾಲೆ ಬಳಿ)"],
+    ["Anjanapura (Near Nisha Dental Clinic)","ಅಂಜನಾಪುರ (ನಿಶಾ ಡೆಂಟಲ್ ಕ್ಲಿನಿಕ್ ಬಳಿ)"]
+  ];
+  var branchGrid = document.getElementById('branch-grid');
+  branchGrid.innerHTML = branches.map(function(b){
+    return '<div class="branch-card"><span class="pin">📍</span>'
+      + '<span><span class="en">'+b[0]+'</span><span class="kn">'+b[1]+'</span></span></div>';
+  }).join('');
+
+  // ---------- language toggle ----------
+  var btnEn = document.getElementById('btn-en');
+  var btnKn = document.getElementById('btn-kn');
+  function setLang(lang){
+    var isKn = lang === 'kn';
+    document.documentElement.classList.toggle('lang-kn', isKn);
+    document.documentElement.setAttribute('lang', isKn ? 'kn' : 'en');
+    btnEn.classList.toggle('active', !isKn);
+    btnKn.classList.toggle('active', isKn);
+    btnEn.setAttribute('aria-pressed', String(!isKn));
+    btnKn.setAttribute('aria-pressed', String(isKn));
+  }
+  btnEn.addEventListener('click', function(){ setLang('en'); });
+  btnKn.addEventListener('click', function(){ setLang('kn'); });
+
+  // ---------- scroll reveal ----------
+  var observer = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){ entry.target.classList.add('in'); }
+    });
+  }, {threshold:0.15});
+  document.querySelectorAll('.reveal').forEach(function(el){ observer.observe(el); });
+</script>
+
+</body>
+</html>
